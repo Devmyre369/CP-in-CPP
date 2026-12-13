@@ -1,14 +1,27 @@
-// In this file we will cover variables and data types operations in C++
-// This program takes two hardcoded values and prints the sumof them
+// Now in this file we will take input fromthe user and make a basic calculator with some basic operations 
 
 #include <iostream>
 using namespace std;
-int main () {
-    int a = 50; // variable declaration a holds the integer value 50
-    int b = 20; // variable declaration b holds the integer value 20
-    int sum = a+b; // variable declaration sum holds the integer value of a + b
-    cout << "The sum is:" << sum << endl;
+int main() {
+    int a, b;
+    int sum , diff, mul, div, mod;
+    cout << "Enter the first number: ";
+    cin >> a;
+    cout << "Enter the second number: ";
+    cin >> b;
+
+    sum = a+b;
+    diff = a-b;
+    mul = a*b;
+    div = a/b;
+    mod = a%b;
+
+    cout << "The sum is: " << sum << endl;
+    cout << "The difference is: " << diff << endl;
+    cout << "The product is: " << mul << endl;
+    cout << "The quotient is: " << div << endl;
+    cout << "The remainder is: " << mod << endl;
     return 0;
     
-}
 
+}
