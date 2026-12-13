@@ -6,6 +6,4 @@ int main() {
     cout << "Preparing For Competitive Programming" << endl;
     return 0;
 
-
-
 }
